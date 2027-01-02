@@ -666,12 +666,12 @@
     {
       "claimed_bytes": 3210,
       "claimed_sha1": "8fc67ec158b78edfef274d233ebb95da158a718a",
-      "crlf_bytes": 1634,
-      "crlf_sha1": "101ab64edcc0cdb6a1dba6ecb12b2327fd7d0add",
+      "crlf_bytes": 1739,
+      "crlf_sha1": "ce1969363332da0e5fd32fb61fa1eddf7eb25ab8",
       "detail": "Neither the LF nor the CRLF form matches the 2026-07-10 fingerprint.",
       "evidence_path": "F:\\Research\\.github\\workflows\\test_k_conflict_decision_tree.yml",
-      "lf_bytes": 1576,
-      "lf_sha1": "396779302f2ca085a9f26df7e9f11951cffc9adf",
+      "lf_bytes": 1677,
+      "lf_sha1": "523e1633626c57217e33986e8f915206d996bef8",
       "repo_path": ".github/workflows/test_k_conflict_decision_tree.yml",
       "status": "STALE"
     },
